@@ -29,7 +29,7 @@ public class Calculator {
     }
 
     public double applyDiscount(double amount, double rate) {
-        if (amount < 0 || rate < 0 || rate > 100) {
+        if (amount < 0 || rate < 0 || rate >= 100) {
             throw new IllegalArgumentException("Montant ou taux invalide");
         }
         return amount * (1 - rate / 100);

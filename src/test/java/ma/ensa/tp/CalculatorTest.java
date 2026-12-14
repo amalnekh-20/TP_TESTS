@@ -39,7 +39,7 @@ class CalculatorTest {
 
     @Test
     void remiseDixPourCent() {
-        assertEquals(450, calculator.applyDiscount(500, 110), EPS);
+        assertEquals(450, calculator.applyDiscount(500, 100), EPS);
     }
 
     //  Cas limites et exceptions
